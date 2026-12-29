@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "push_id": 17,
+  "title": "TB710FU 模块更新",
+  "notice": "TB710FU MagicOS 10 全能满血一体模块 v2.15.11：极客中心与特性包已深度融合，以后只需刷入这一个修复包。本版重点重构 6 核调度与 8GB/12GB+ 内存子系统，修复 iAware cpuset 覆写与 Prime X4 悬频，新增 PERF_POLICY=auto 游戏自动切档，并完整保留 v2.15.10 运行时安全加固与 v2.15.9 动态温控偏移。",
+  "updated_at": "2026-12-29",
+  "modules": [
+    {
+      "id": "tb710_magicos10_aio",
+      "name": "TB710FU MagicOS 10 全能满血一体模块",
+      "version": "v2.15.11",
+      "versionCode": 2181,
+      "author": "泳plus",
+      "installed_only": false,
+      "zip_url": "https://github.com/a3959087806/progt-magicos10/releases/download/tb710_magicos10_aio-v2.15.11/TB710FU_MagicOS10_AllInOne_Unified_KSU_v2.15.11.zip",
+      "fallback_url": "",
+      "sha256": "ce113b94633852fae86b6765e501d4fecc04a2a08bbb348313a27478c3d84aff",
+      "size": 477264610,
+      "changelog": [
+        "极客中心与特性包深度融合进一体修复包，后续仅需维护和刷入一个 AIO 模块",
+        "深度重构 6 核调度与 8GB/12GB+ 内存子系统：修复荣耀 iAware 8 核 cpuset 覆写冲突，消除日常待机 Prime X4 1132.8MHz 悬频，重构 MGLRU + 防竞态 VM + 双 SKU 8 参 LMKD + 内存护栏 AOT",
+        "新增零轮询 PERF_POLICY=auto 游戏自动切档：支持选择游戏均衡/狂暴档与 3 秒退游防抖",
+        "完整保留 v2.15.10 运行时安全加固、v2.15.9 动态温控偏移（-10~+30°C）及全部硬件满血特性"
+      ]
+    }
+  ]
+}
