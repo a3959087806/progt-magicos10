@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "push_id": 17,
+  "push_id": 18,
   "title": "TB710FU 模块更新",
-  "notice": "TB710FU MagicOS 10 全能满血一体模块 v2.15.11：极客中心与特性包已深度融合，以后只需刷入这一个修复包。本版重点重构 6 核调度与 8GB/12GB+ 内存子系统，修复 iAware cpuset 覆写与 Prime X4 悬频，新增 PERF_POLICY=auto 游戏自动切档，并完整保留 v2.15.10 运行时安全加固与 v2.15.9 动态温控偏移。",
+  "notice": "TB710FU MagicOS 10 全能满血一体模块 v2.15.11：极客中心与特性包已深度融合，以后只需刷入这一个修复包。本版重点重构 6 核调度与 8GB/12GB+ 内存子系统，修复 iAware cpuset 覆写与 Prime X4 悬频，新增 PERF_POLICY=auto 游戏自动切档，并完整保留 v2.15.10 运行时安全加固与 v2.15.9 动态温控偏移。新增「梦华插帧HDR超分」v1.2.0 推送：高通原生超分 + HTP 硬件插帧 + 感知 HDR + 视频 VPP 增强。",
   "updated_at": "2026-12-29",
   "modules": [
     {
@@ -21,6 +21,24 @@
         "深度重构 6 核调度与 8GB/12GB+ 内存子系统：修复荣耀 iAware 8 核 cpuset 覆写冲突，消除日常待机 Prime X4 1132.8MHz 悬频，重构 MGLRU + 防竞态 VM + 双 SKU 8 参 LMKD + 内存护栏 AOT",
         "新增零轮询 PERF_POLICY=auto 游戏自动切档：支持选择游戏均衡/狂暴档与 3 秒退游防抖",
         "完整保留 v2.15.10 运行时安全加固、v2.15.9 动态温控偏移（-10~+30°C）及全部硬件满血特性"
+      ]
+    },
+    {
+      "id": "tb710_magicos10_gpp_enhance",
+      "name": "梦华插帧HDR超分",
+      "version": "v1.2.0",
+      "versionCode": 120,
+      "author": "Menghua & Antigravity",
+      "installed_only": false,
+      "zip_url": "https://github.com/a3959087806/progt-magicos10/releases/download/tb710_magicos10_gpp_enhance-v1.2.0/TB710FU_MagicOS10_GPP_Enhance_v1.2.0.zip",
+      "fallback_url": "",
+      "sha256": "70d0b4ae87a89791060237c2fe7141e03605a7f754fbb3365347eeed444998dc",
+      "size": 127847,
+      "changelog": [
+        "新增纯 C ARM64 NDK AMediaCodec 拦截：PiliPlus / 荣耀视频接入高通原生 VPP",
+        "视频 1.5×/2.0× 倍速动态检测自动旁路 FRC 防掉帧",
+        "libMotionEngine.so 合入 gppservice teardown 死锁护航",
+        "全新 KSU WebUI：甜点预设、统一游戏管理、一键控制中心磁贴与 10 项体检自愈"
       ]
     }
   ]
