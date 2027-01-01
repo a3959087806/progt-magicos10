@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "push_id": 18,
+  "push_id": 19,
   "title": "TB710FU 模块更新",
-  "notice": "TB710FU MagicOS 10 全能满血一体模块 v2.15.11：极客中心与特性包已深度融合，以后只需刷入这一个修复包。本版重点重构 6 核调度与 8GB/12GB+ 内存子系统，修复 iAware cpuset 覆写与 Prime X4 悬频，新增 PERF_POLICY=auto 游戏自动切档，并完整保留 v2.15.10 运行时安全加固与 v2.15.9 动态温控偏移。新增「梦华插帧HDR超分」v1.2.0 推送：高通原生超分 + HTP 硬件插帧 + 感知 HDR + 视频 VPP 增强。",
-  "updated_at": "2026-12-29",
+  "notice": "TB710FU MagicOS 10 全能满血一体模块 v2.15.11：极客中心与特性包已深度融合，以后只需刷入这一个修复包。本版重点重构 6 核调度与 8GB/12GB+ 内存子系统，修复 iAware cpuset 覆写与 Prime X4 悬频，新增 PERF_POLICY=auto 游戏自动切档，并完整保留 v2.15.10 运行时安全加固与 v2.15.9 动态温控偏移。新增「梦华插帧HDR超分」v1.2.0 推送：高通原生超分 + HTP 硬件插帧 + 感知 HDR + 视频 VPP 增强。新增「极限电竞模式」v2.0.2 推送：修复刷入后打不开/闪退，4 路并发无损冻结 77 项，支持狂暴档、满血触控、大页整理联动与控制中心磁贴一键开关。",
+  "updated_at": "2027-01-01",
   "modules": [
     {
       "id": "tb710_magicos10_aio",
@@ -39,6 +39,24 @@
         "视频 1.5×/2.0× 倍速动态检测自动旁路 FRC 防掉帧",
         "libMotionEngine.so 合入 gppservice teardown 死锁护航",
         "全新 KSU WebUI：甜点预设、统一游戏管理、一键控制中心磁贴与 10 项体检自愈"
+      ]
+    },
+    {
+      "id": "tb710_extreme_esports",
+      "name": "极限电竞模式",
+      "version": "v2.0.2",
+      "versionCode": 202,
+      "author": "泳plus",
+      "installed_only": false,
+      "zip_url": "https://github.com/a3959087806/progt-magicos10/releases/download/tb710_extreme_esports-v2.0.2/TB710FU_ExtremeEsportsMode_v2.0.2.zip",
+      "fallback_url": "",
+      "sha256": "97c6807f1775531bbdb3693a5d88e8b5e6b212c83fe393f095d8e0c4c62b8adf",
+      "size": 39029,
+      "changelog": [
+        "彻底修复部分设备刷入后打不开/闪退：移除 /system/app tmpfs overlay 冲突，改为原生 /data/app 静默安装",
+        "内置独立 sepolicy.rule，去除小窗/多窗冲突的 requestWindowFeature；WebView 禁用/缺失时自动切换 100% 原生防闪退界面",
+        "兼容 Android 10~17 / MagicOS 9~11 / KernelSU / SukiSU / APatch / Magisk",
+        "4 路并发无损冻结 77 项，狂暴档 / 满血触控 / 大页整理联动，控制中心磁贴一键开关，零轮询 inotifyd"
       ]
     }
   ]
