@@ -1,62 +1,60 @@
 {
   "schema": 1,
-  "push_id": 23,
+  "push_id": 24,
   "title": "TB710FU 模块更新",
-  "notice": "TB710FU 极限电竞模式升级至 v2.3.1：控制中心磁贴重构 3 套独立矢量图标 + 4字单行标题 + 灰态实时过渡（熄灭「电竞模式」→ 双箭疾风「轻快模式」→ 护盾闪电「极限电竞」），修复展开面板实时刷新与游戏内小窗误弹 HUD，新增零冻结轻快模式；同步包含 MagicOS 10 AIO v2.15.11 与梦华插帧 HDR 超分 v1.2.0。",
+  "notice": "MagicOS 10 全栈触控低延迟与三模块零冲突更新上线：AIO v2.15.13 专属重校 144Hz/120Hz 低延迟 SurfaceFlinger 时序（6.8ms/3.8ms）并打通极限电竞模式 v2.3.2 原子协调协议（零触控抢写、零退游互跳、零重复热重启）；同步推送双系统自适应低功耗版梦华插帧 HDR 超分 v1.2.3（闲置 CPU 降 90%+）。",
   "updated_at": "2027-01-02",
   "modules": [
     {
       "id": "tb710_magicos10_aio",
       "name": "TB710FU MagicOS 10 全能满血一体模块",
-      "version": "v2.15.11",
-      "versionCode": 2181,
+      "version": "v2.15.13",
+      "versionCode": 2183,
       "author": "泳plus",
       "installed_only": false,
-      "zip_url": "https://github.com/a3959087806/progt-magicos10/releases/download/tb710_magicos10_aio-v2.15.11/TB710FU_MagicOS10_AllInOne_Unified_KSU_v2.15.11.zip",
+      "zip_url": "https://github.com/a3959087806/progt-magicos10/releases/download/tb710_magicos10_aio-v2.15.13/TB710FU_MagicOS10_AllInOne_Unified_KSU_v2.15.13.zip",
       "fallback_url": "",
-      "sha256": "ce113b94633852fae86b6765e501d4fecc04a2a08bbb348313a27478c3d84aff",
-      "size": 477264610,
+      "sha256": "d7a687c30eac318fdc0bd1e975b567444a60948ce2c1bb46616220b67245f86a",
+      "size": 477252323,
       "changelog": [
-        "极客中心与特性包深度融合进一体修复包，后续仅需维护和刷入一个 AIO 模块",
-        "深度重构 6 核调度与 8GB/12GB+ 内存子系统：修复荣耀 iAware 8 核 cpuset 覆写冲突，消除日常待机 Prime X4 1132.8MHz 悬频，重构 MGLRU + 防竞态 VM + 双 SKU 8 参 LMKD + 内存护栏 AOT",
-        "新增零轮询 PERF_POLICY=auto 游戏自动切档：支持选择游戏均衡/狂暴档与 3 秒退游防抖",
-        "完整保留 v2.15.10 运行时安全加固、v2.15.9 动态温控偏移（-10~+30°C）及全部硬件满血特性"
+        "【MagicOS 10 专属低延迟高刷】针对 MagicOS 10 Mode 0 (uclamp.min=0) 与完整模糊重校 SurfaceFlinger 144Hz/120Hz 工作时长（app 6.8ms / sf 3.8ms，取代联想 60Hz 旧 11.33ms/5.33ms 默认值），大幅降低触控输入延迟并杜绝帧节奏拖影",
+        "【零冲突协同】全面接入极限电竞模式 v2.3.2 原子协调协议（/dev/tb710_esports_*）：智能自动切档在极限电竞接管态绝不退游覆盖、在轻快模式退游稳回 Mode 5；触控守护零抢写、温控引擎单次重启、弹性调度不改写 tb710_prefs.conf；模块设置面板实时展示接管状态",
+        "【包含 v2.15.12 丝滑增强】保留 MagicOS 10 零悬频基线，日常档解锁 LPDDR5X 4224MHz / LLCC 1066MHz 峰值带宽 + SurfaceFlinger uclamp.min=200 + 完整 MagicOS 11 原生通透控制中心/液态玻璃/生产力任务栏特性",
+        "完整保留 v2.15.11 6 核调度与双 SKU 内存重构、v2.15.10 运行时安全加固、v2.15.9 动态温控偏移、极客中心 V2 与全部硬件满血特性"
       ]
     },
     {
       "id": "tb710_magicos10_gpp_enhance",
       "name": "梦华插帧HDR超分",
-      "version": "v1.2.0",
-      "versionCode": 120,
+      "version": "v1.2.3",
+      "versionCode": 123,
       "author": "Menghua & Antigravity",
       "installed_only": false,
-      "zip_url": "https://github.com/a3959087806/progt-magicos10/releases/download/tb710_magicos10_gpp_enhance-v1.2.0/TB710FU_MagicOS10_GPP_Enhance_v1.2.0.zip",
+      "zip_url": "https://github.com/a3959087806/progt-magicos10/releases/download/tb710_magicos10_gpp_enhance-v1.2.3/TB710FU_MagicOS10_GPP_Enhance_v1.2.3.zip",
       "fallback_url": "",
-      "sha256": "70d0b4ae87a89791060237c2fe7141e03605a7f754fbb3365347eeed444998dc",
-      "size": 127847,
+      "sha256": "ac9bc6053d8a7c35ba0f83177939e93c15cb4de4bd121f9418ad8c562dde45a1",
+      "size": 129920,
       "changelog": [
-        "新增纯 C ARM64 NDK AMediaCodec 拦截：PiliPlus / 荣耀视频接入高通原生 VPP",
-        "视频 1.5×/2.0× 倍速动态检测自动旁路 FRC 防掉帧",
-        "libMotionEngine.so 合入 gppservice teardown 死锁护航",
-        "全新 KSU WebUI：甜点预设、统一游戏管理、一键控制中心磁贴与 10 项体检自愈"
+        "重构 tb710_gpp_guard.sh 自适应低功耗轮询（游戏内 0.5s 热切 / 桌面闲置 2.5s / 息屏 6s 零 ps 派生 + stat 轻量指纹），闲置后台 CPU 消耗降幅 >90%",
+        "修复关闭「全局插帧」磁贴后在无超分/HDR 需求时自动进入 SAFE-IDLE 停用 gppservice，零帧率与延迟干扰",
+        "统一双系统自动适配（MagicOS 10 16 处热补丁 + MagicOS 11 19 处热补丁），完整保留纯 C ARM64 NDK 视频 VPP、倍速自动旁路 FRC、libMotionEngine.so 单 Pass SGSR/HDR 与 teardown 死锁护航"
       ]
     },
     {
       "id": "tb710_extreme_esports",
       "name": "极限电竞模式",
-      "version": "v2.3.1",
-      "versionCode": 231,
+      "version": "v2.3.2",
+      "versionCode": 232,
       "author": "泳plus",
       "installed_only": false,
-      "zip_url": "https://github.com/a3959087806/progt-magicos10/releases/download/tb710_extreme_esports-v2.3.1/TB710FU_ExtremeEsportsMode_v2.3.1.zip",
+      "zip_url": "https://github.com/a3959087806/progt-magicos10/releases/download/tb710_extreme_esports-v2.3.2/TB710FU_ExtremeEsportsMode_v2.3.2.zip",
       "fallback_url": "",
-      "sha256": "7eaa99c4be93c14e98a0b214123f7e1ef7915b827d210f8e3cd055915dfcc12f",
-      "size": 76591,
+      "sha256": "ba0fc44bec74b8eadc57273871d1d284d2bcfca9bf896cddb277f2856a27c1db",
+      "size": 67414,
       "changelog": [
-        "控制中心 3 态磁贴全面视觉重构 + 展开态实时秒刷修复：日常模式（熄灭单闪电「电竞模式」）→ 轻快模式（亮起双箭疾风「»»」+「轻快模式」）→ 极限电竞（亮起护盾闪电 +「极限电竞」），切换中自动灰态显示「切轻快中 / 切电竞中 / 回日常中」，4 字单行绝不换行、一眼分清当前档位",
-        "修复荣耀控制中心展开磁贴页触发 onStopListening 导致状态刷新滞后的问题：保持监听至面板销毁，展开页连点切换图标与标题毫秒级实时同步",
-        "全新零冻结「轻快模式」：联动 AIO Mode 5 轻快性能 + NT36532 轻量触控 Lv.2 + 停 kcompactd 防抖大页整理 + 青蓝大屏 HUD，保留桌面 700MB 保护与省电温控，且退出游戏后自动守护恢复触控档位",
-        "彻底修复游戏内开关小窗误弹进游戏 HUD（按游戏包名+进程 PID 会话级去重），完整包含 700dp×460dp 居中大屏重特效 HUD、5 档动态温控、Wi-Fi 低延迟、700MB 内存解锁与 100% 无损还原"
+        "【零冲突原子协议】全面打通与 MagicOS 10 / 11 AIO 一体模块的共享协调标记（/dev/tb710_esports_*）：彻底消除轻快/电竞模式与 AIO 之间的触控抢写、退游 3 秒互跳覆盖、温控引擎重复重启与配置覆写；自动适配 MagicOS 10 无 700MB memcg 锁定场景",
+        "【触控与轻快重构】修正 NT36532 非单调 SPI 查表问题，轻快模式默认触控改 0（升级自动迁移，日常零覆写、进游交由 AIO 自动拉满，退游稳回 Mode 5）；移除轻快模式同步 compact_memory=1 造成的切换卡顿，电竞大页整理改异步零阻塞",
+        "完整保留 3 套独立矢量图标 4 字单行磁贴（电竞模式 / 轻快模式 / 极限电竞）、展开面板实时秒刷、游戏内小窗 PID 去重防误弹、144Hz 居中大屏重特效 HUD、动态温控与 100% 无损还原"
       ]
     }
   ]
