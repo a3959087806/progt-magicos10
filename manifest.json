@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "push_id": 22,
+  "push_id": 23,
   "title": "TB710FU 模块更新",
   "notice": "TB710FU 极限电竞模式升级至 v2.3.1：控制中心磁贴重构 3 套独立矢量图标 + 4字单行标题 + 灰态实时过渡（熄灭「电竞模式」→ 双箭疾风「轻快模式」→ 护盾闪电「极限电竞」），修复展开面板实时刷新与游戏内小窗误弹 HUD，新增零冻结轻快模式；同步包含 MagicOS 10 AIO v2.15.11 与梦华插帧 HDR 超分 v1.2.0。",
   "updated_at": "2027-01-02",
@@ -50,8 +50,8 @@
       "installed_only": false,
       "zip_url": "https://github.com/a3959087806/progt-magicos10/releases/download/tb710_extreme_esports-v2.3.1/TB710FU_ExtremeEsportsMode_v2.3.1.zip",
       "fallback_url": "",
-      "sha256": "267e36236d29d755190e8f4a5b5b08aa7499633ab7cd472626c01b915b927ffd",
-      "size": 76505,
+      "sha256": "7eaa99c4be93c14e98a0b214123f7e1ef7915b827d210f8e3cd055915dfcc12f",
+      "size": 76591,
       "changelog": [
         "控制中心 3 态磁贴全面视觉重构 + 展开态实时秒刷修复：日常模式（熄灭单闪电「电竞模式」）→ 轻快模式（亮起双箭疾风「»»」+「轻快模式」）→ 极限电竞（亮起护盾闪电 +「极限电竞」），切换中自动灰态显示「切轻快中 / 切电竞中 / 回日常中」，4 字单行绝不换行、一眼分清当前档位",
         "修复荣耀控制中心展开磁贴页触发 onStopListening 导致状态刷新滞后的问题：保持监听至面板销毁，展开页连点切换图标与标题毫秒级实时同步",
